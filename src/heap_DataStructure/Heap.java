@@ -92,7 +92,7 @@ public class Heap<T extends Comparable<T>> {
 		}
 		
 		// now if min is not same index then perform swapping
-		if(min != index) {
+		else if(min != index) {
 			swap(min,index);
 			downhill(min);
 		}
